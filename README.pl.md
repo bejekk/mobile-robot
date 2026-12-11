@@ -34,7 +34,7 @@ Nie ma tu notatek roboczych, dumpów CubeIDE, kopii zapasowych KiCad, filmów an
 
 ## Firmware (STM32)
 
-Otwórz folder `firmware/` w STM32CubeIDE (projekt dual-core nadal nazywa się `jakie_wyjscia` — tak zapisał CubeMX). Zbuduj konfigurację **CM7 Debug** oraz CM4, jeśli boot dual-core ma zostać zachowany.
+Otwórz folder `firmware/` w STM32CubeIDE. Zbuduj konfigurację **CM7 Debug** oraz CM4, jeśli boot dual-core ma zostać zachowany.
 
 Aplikacja użytkownika:
 
